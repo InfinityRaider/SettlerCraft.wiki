@@ -1,4 +1,3 @@
-#Buildings
 SettlerCraft features a wide range of building types and buildings, [here](https://github.com/InfinityRaider/SettlerCraft/wiki/Buildings) you can find a quick summary of all these buildings.
 
 # Town Hall
