@@ -1,4 +1,4 @@
-SettlerCraft features a wide range of building types and buildings, [here](https://github.com/InfinityRaider/SettlerCraft/wiki/Buildings) you can find a quick summary of all these buildings.
+SettlerCraft features a wide range of building types and buildings, here you can find a quick summary of all these buildings.
 
 # Town Hall
 The town hall is the heart of the settlement, it is the first building which can and has to be built and defines which buildings can be built next. When your settlement meets certain requirements, you can upgrade your town hall to the next tier which unlocks new buildings and possibilities. The town hall is also the building where settlers will go to if they have some kind of problem, this makes it easy for you, the mayor to find out which citizens are stuck and need some input or assistance. 
