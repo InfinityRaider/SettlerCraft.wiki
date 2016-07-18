@@ -70,6 +70,7 @@ These buildings are not particularly useful for the settlers themselves, but can
  * Rail Station: a building which allows settlements to be connected to a railway network.
  * Prison Block: a building with 6 cells to lock up naughty settlers or a rivalling mayor's daughter.
  * Council Hall: a building where you can give grand speeches to your servants
+ * Stables: a building to store horses for yourself or your cavalry
 
 
 #Decorative
